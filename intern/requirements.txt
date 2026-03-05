@@ -1,0 +1,16 @@
+# NexusAI Intern Challenge — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Task 1: AI Message Handler ─────────────────────────────────────────────────
+openai>=1.30.0              # Async OpenAI client (GPT-4o-mini)
+
+# ── Task 2: Database Schema ────────────────────────────────────────────────────
+asyncpg>=0.29.0             # Async PostgreSQL driver (asyncpg)
+# Alternative: psycopg[binary,pool]>=3.1  (psycopg3 — swap in db_schema.py)
+
+# ── Task 3 & 4: No extra deps beyond stdlib ────────────────────────────────────
+# asyncio, dataclasses, typing, random, time — all in stdlib
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+pytest>=8.0.0               # Test runner
+pytest-asyncio>=0.23.0      # Async test support (if needed for integration tests)
